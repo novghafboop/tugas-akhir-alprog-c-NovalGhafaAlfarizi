@@ -1,9 +1,5 @@
 # Usulan Masalah: Pencatat & Analisis Konsumsi BBM Harian Komuter
 
-* **Nama:** Noval Ghafa Alfarizi
-* **Kelas:** MKB 1B
-* **Mata Kuliah:** Algoritma dan Pemrograman C
-
 ## 1. Masalah dan Calon Pengguna
 Mahasiswa atau pekerja komuter yang menempuh perjalanan pulang-pergi secara rutin menggunakan sepeda motor sering melakukan pengisian BBM tanpa catatan yang terstruktur. Akibatnya, pengguna kesulitan mengetahui efisiensi konsumsi bahan bakar (`km/liter`), memantau total pengeluaran BBM, serta mengenali kapan pemakaian mulai lebih boros dari kebiasaan normal. Selama ini pencatatan umumnya hanya mengandalkan ingatan atau potongan catatan terpisah tanpa rekap dan perbandingan yang jelas.
 
