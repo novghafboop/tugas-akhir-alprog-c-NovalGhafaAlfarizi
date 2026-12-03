@@ -33,3 +33,11 @@
 * **Perintah Kompilasi:**
   ```bash
   gcc src/main.c -Wall -Wextra -o program_bbm
+---
+link docs :
+* **usulan Masalah:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/usulan-masalah.md
+* **Rancangan:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/rancangan.md
+* **Laporan:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/laporan.md
+* **Pengujian:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/pengujian.md
+* **Catatan proses:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/catatan-proses.md
+* **Penggunaan AI:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/penggunaan-ai.md
