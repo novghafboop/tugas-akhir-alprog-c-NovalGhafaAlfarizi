@@ -38,3 +38,22 @@ Seluruh catatan disimpan dalam `typedef struct LogBBM` menggunakan array `daftar
 * `jarak_km` (`double`): jarak tempuh perjalanan sejak pengisian (km).
 * `km_per_liter` (`double`): hasil perhitungan rasio efisiensi (`jarak_km / liter`).
 * `status` (`char[16]`): kategori efisiensi (`Hemat`, `Normal`, atau
+## 6. Pembagian Fungsi
+Selain `main()`, program membagi tugas ke dalam beberapa fungsi di `src/main.c`:
+* `muat_data_contoh()`: mengisi data contoh simulasi awal (minimal 5 data) untuk keperluan uji coba/demonstrasi.
+* `generate_id_otomatis()`: menghasilkan ID baru secara otomatis berdasarkan nilai ID terbesar yang sudah ada.
+* `baca_tanggal_valid()`, `baca_int_rentang()`, `baca_double_min()`: memvalidasi input pengguna dan membersihkan buffer saat terjadi salah input.
+* `tambah_data()`: mengumpulkan input data baru dan memasukkannya ke dalam array.
+* `perbarui_analisis()`: menghitung rasio `km/liter`, total biaya, total jarak, rata-rata efisiensi, dan menentukan status efisiensi.
+* `tampilkan_data()`: menyajikan data dalam format tabel serta mencetak ringkasan analisis.
+* `urutkan_data()`: mengurutkan elemen array berdasarkan kriteria yang dipilih pengguna menggunakan *Selection Sort*.
+* `cari_data()`: menelusuri array untuk menemukan data berdasarkan ID atau jenis BBM menggunakan *Linear Search*.
+
+## 7. Alasan Pemilihan Algoritma Sorting dan Searching
+* **Sorting — *Selection Sort*:** Dipilih karena logikanya lugas, mudah dipahami dan dijelaskan, bekerja langsung di tempat (*in-place*) tanpa membutuhkan array tambahan berukuran besar, serta cukup efisien untuk ukuran data kecil hingga menengah seperti kapasitas array program (`<= 25` data). Kriteria pengurutan berdasarkan biaya tertinggi atau efisiensi `km/liter` tertinggi membantu pengguna melihat pengisian termahal atau perjalanan paling efisien.
+* **Searching — *Linear Search*:** Dipilih karena dapat diterapkan langsung pada array yang belum terurut berdasarkan kriteria apa pun, mendukung pencarian berdasarkan `id` maupun pencocokan semua entri dengan `jenis_bbm` tertentu, serta jelas alur penelusurannya dari indeks awal hingga akhir.
+
+## 8. Batasan Program
+* Data disimpan di memori selama program berjalan dan belum disimpan secara permanen ke berkas eksternal.
+* Validasi tanggal memeriksa tahun `>= 2000`, bulan `1..12`, dan hari `1..31`, tetapi belum membedakan jumlah hari per bulan (seperti 28/29/30/31 hari) maupun tahun kabisat.
+* Input jenis BBM dibaca sebagai satu kata tanpa spasi.
