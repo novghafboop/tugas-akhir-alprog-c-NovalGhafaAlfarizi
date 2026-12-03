@@ -1,1 +1,7 @@
-
+# Contoh Data Simulasi Konsumsi BBM Komuter (Minimal 5 Data)
+# Format: ID | Tanggal (YYYYMMDD) | Jenis BBM | Liter | Biaya (Rp) | Jarak (km)
+101 | 20261110 | Pertalite | 2.50 | 25000 | 110.0
+102 | 20261113 | Pertamax  | 2.20 | 28000 | 108.0
+103 | 20261116 | Pertalite | 3.00 | 30000 | 114.0
+104 | 20261119 | Pertamax  | 2.00 | 25500 | 102.0
+105 | 20261122 | Pertalite | 2.80 | 28000 | 98.0
