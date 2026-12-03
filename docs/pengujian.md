@@ -14,5 +14,5 @@
 ---
 
 ## Catatan Evaluasi Pengujian
-* **Jika ada kegagalan / keterbatasan yang teramati:** Validasi tanggal saat ini mengecek tahun `>= 2000`, bulan `1..12`, dan hari `1..31`, sehingga tanggal seperti `20260230` masih lolos format dasar karena belum mengecek jumlah hari per bulan dan tahun kabisat. Dugaan penyebabnya adalah pengecekan masih difokuskan pada batas rentang umum `YYYYMMDD` agar sederhana dan mudah dipahami.
+* **Jika ada kegagalan / keterbatasan :** Validasi tanggal saat ini mengecek tahun `>= 2000`, bulan `1..12`, dan hari `1..31`, sehingga tanggal seperti `20260230` masih lolos format dasar karena belum mengecek jumlah hari per bulan dan tahun kabisat. penyebabnya adalah pengecekan masih difokuskan pada batas rentang umum `YYYYMMDD` agar sederhana dan mudah dipahami.
 ```[cite: 2, 5]
