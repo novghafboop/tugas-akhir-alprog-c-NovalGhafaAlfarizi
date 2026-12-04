@@ -43,8 +43,7 @@ link docs :
 * **Penggunaan AI:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/penggunaan-ai.md
 ---
 Link Video :
-https://drive.google.com/file/d/1QnkwFkg6_ELJpYtlVnkLoZZ7ZceSZGEQ/view?usp=drive_link
-
+https://drive.google.com/file/d/1OM1zTygByQFU5O3BMXgR8HWxRrq8VQlp/view?usp=drive_link
 ---
 ## Keterbatasan Program
 * Data hanya tersimpan di memori selama program berjalan dan belum disimpan otomatis ke file eksternal (sehingga hilang saat program ditutup).
