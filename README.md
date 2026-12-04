@@ -41,3 +41,18 @@ link docs :
 * **Pengujian:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/pengujian.md
 * **Catatan proses:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/catatan-proses.md
 * **Penggunaan AI:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/penggunaan-ai.md
+---
+Link Video :
+https://drive.google.com/file/d/1QnkwFkg6_ELJpYtlVnkLoZZ7ZceSZGEQ/view?usp=drive_link
+
+---
+## Keterbatasan Program
+* Data hanya tersimpan di memori selama program berjalan dan belum disimpan otomatis ke file eksternal (sehingga hilang saat program ditutup).
+* Validasi tanggal memeriksa tahun `>= 2000`, bulan `1..12`, dan hari `1..31`, tetapi belum membedakan jumlah hari per bulan maupun tahun kabisat.
+* Input jenis BBM dibaca sebagai satu kata tanpa spasi.
+* Program berjalan di terminal (CLI) tanpa antarmuka grafis (GUI), koneksi internet, basis data, maupun pembacaan sensor/GPS kendaraan.
+
+## Sumber Pustaka / Kode yang Digunakan
+* Pustaka standar bahasa C (`<stdio.h>` dan `<string.h>`).
+* Materi kuliah Algoritma dan Pemrograman C (konsep fungsi, `array`, `struct`, *Selection Sort*, dan *Linear Search*).
+* Seluruh logika program, struktur data, serta algoritma *sorting* dan *searching* pada `src/main.c` ditulis secara mandiri; rincian bantuan AI dicatat pada `docs/penggunaan-ai.md`
