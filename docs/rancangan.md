@@ -1,6 +1,9 @@
 # Rancangan dan Progres: Pencatat & Analisis Konsumsi BBM Harian Komuter
 
-## 1. Pseudocode / Alur Program
+## 1. Flowchart
+https://drive.google.com/file/d/1QSilhHGaEval0yRWKPcN58Tj1CoWdNTK/view?usp=sharing
+
+## 2. Pseudocode / Alur Program
 ```text
 MULAI
   Inisialisasi array LogBBM berkapasitas MAX_DATA (25), jumlah_data = 0
