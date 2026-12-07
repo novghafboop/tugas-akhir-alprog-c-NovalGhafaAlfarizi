@@ -35,12 +35,12 @@
   gcc src/main.c -Wall -Wextra -o program_bbm
 ---
 link docs :
-* **usulan Masalah:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/usulan-masalah.md
-* **Rancangan:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/rancangan.md
-* **Laporan:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/laporan.md
-* **Pengujian:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/pengujian.md
-* **Catatan proses:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/catatan-proses.md
-* **Penggunaan AI:** https://github.com/novghafboop/tugas-akhir-alprog-c-NovalGhafaAlfarizi/blob/main/docs/penggunaan-ai.md
+* [Usulan Masalah](docs/usulan-masalah.md)
+* [Rancangan Program dan Flowchart](docs/rancangan.md)
+* [Laporan Akhir](docs/laporan.md)
+* [Dokumentasi Pengujian](docs/pengujian.md)
+* [Catatan Proses Pengembangan](docs/catatan-proses.md)
+* [Pernyataan Penggunaan AI dan Sumber Belajar](docs/penggunaan-ai.md)
 ---
 Link Video :
 https://drive.google.com/file/d/1OM1zTygByQFU5O3BMXgR8HWxRrq8VQlp/view?usp=drive_link
